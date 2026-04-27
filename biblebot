@@ -1,1 +1,8 @@
-
+biblebot/
+    main.py
+    bible_api.py
+    selector.py
+    generator.py
+    state.json
+requirements.txt
+README.md
